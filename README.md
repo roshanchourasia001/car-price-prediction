@@ -1,4 +1,5 @@
 # Car-Price-Prediction
+![car-price-pridiction](static/car_price.jpg)
 
 How do you evaluate the apt Price for a second hand cars?
 
