@@ -9,7 +9,7 @@ In this case study, your task is to create a machine learning model which can pr
 
 In below case study I will discuss the step by step approach to create a Machine Learning predictive model in such scenarios.
 
-### Flow of the case study is as below:
+# Flow of the case study is as below:
 - Reading the data in python
 - Defining the problem statement
 - Identifying the Target variable
@@ -27,18 +27,18 @@ In below case study I will discuss the step by step approach to create a Machine
 - Trying multiple Regression algorithms
 - Selecting the best Model
 
-### Reading the data into python
+# Reading the data into python
 
 The data has one file "CarPricesData.csv". This file contains 1435 car prices data.
 
 You can download the data required for this case study here
 
-### Data description
+# Data description
 The business meaning of each column in the data is as below
 
-### Defining the problem statement:
+# Defining the problem statement:
 Create a ML model which can predict the apt Price of a computer
-### Target Variable: Price
+# Target Variable: Price
 Predictors: Age, KM, FuelType, CC etc.
 
 1. Price: The Price of the car in dollars
