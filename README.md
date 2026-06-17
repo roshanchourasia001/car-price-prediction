@@ -29,7 +29,7 @@ In below case study I will discuss the step by step approach to create a Machine
 
 # Reading the data into python
 
-The data has one file "CarPricesData.csv". This file contains 1435 car prices data.
+The data has one file ![](CarPricesData.csv). This file contains 1435 car prices data.
 
 You can download the data required for this case study here
 
@@ -51,6 +51,16 @@ Predictors: Age, KM, FuelType, CC etc.
 8. CC: The engine size of the car
 9. Doors: The number of doors in the car
 10. Weight: The weight of the car
+
+## Connect With Me
+
+If you found this project helpful, feel free to connect with me and follow my work:
+
+ 📌LinkedIn: https://www.linkedin.com/in/roshan-chourasia-122a8b252
+
+💼 GitHub: https://github.com/roshanchourasia001
+
+⭐ Don't forget to star this repository if you found it useful!
 
 
 
